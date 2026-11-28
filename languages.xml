@@ -213328,8 +213328,6 @@
   </Language>
   <Language>
     <Id>Punjabi_Before1924</Id>
-    <GameIds>
-    </GameIds>
     <FallbackLanguages>
       <LanguageId>Punjabi_Before1991</LanguageId>
       <LanguageId>Punjabi</LanguageId>

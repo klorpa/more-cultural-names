@@ -1709,6 +1709,30 @@
     </Names>
   </LocationEntity>
   <LocationEntity>
+    <Id>arabia_british</Id>
+    <Names>
+      <Name language="English" value="British Arabia" adjective="British Arabian" />
+    </Names>
+  </LocationEntity>
+  <LocationEntity>
+    <Id>arabia_central</Id>
+    <Names>
+      <Name language="English" value="Central Arabia" adjective="Central Arabian" />
+    </Names>
+  </LocationEntity>
+  <LocationEntity>
+    <Id>arabia_german</Id>
+    <Names>
+      <Name language="English" value="German Arabia" adjective="German Arabian" />
+    </Names>
+  </LocationEntity>
+  <LocationEntity>
+    <Id>arabia_middle</Id>
+    <Names>
+      <Name language="English" value="Middle Arabia" adjective="Middle Arabian" />
+    </Names>
+  </LocationEntity>
+  <LocationEntity>
     <Id>arabiatia</Id>
     <Names>
       <Name language="English" value="Arabiatia" adjective="Arabiatian" />
@@ -2124,6 +2148,24 @@
       <Name language="Romanian" value="Austria Interioară" />
       <Name language="Slovene" value="Notranja Avstrija" />
       <Name language="Spanish" value="Austria Interior" />
+    </Names>
+  </LocationEntity>
+  <LocationEntity>
+    <Id>austria_colonial</Id>
+    <Names>
+      <Name language="English" value="Colonial Austria" adjective="Colonial Austrian" />
+    </Names>
+  </LocationEntity>
+  <LocationEntity>
+    <Id>austria_great</Id>
+    <Names>
+      <Name language="English" value="Great Austria" adjective="Great Austrian" />
+    </Names>
+  </LocationEntity>
+  <LocationEntity>
+    <Id>austria_greater</Id>
+    <Names>
+      <Name language="English" value="Greater Austria" adjective="Greater Austrian" />
     </Names>
   </LocationEntity>
   <LocationEntity>
@@ -3967,6 +4009,42 @@
     </Names>
   </LocationEntity>
   <LocationEntity>
+    <Id>britain_colonial</Id>
+    <Names>
+      <Name language="English" value="Colonial Britain" adjective="Colonial British" />
+    </Names>
+  </LocationEntity>
+  <LocationEntity>
+    <Id>britain_communist</Id>
+    <Names>
+      <Name language="English" value="Communist Britain" adjective="Communist British" />
+    </Names>
+  </LocationEntity>
+  <LocationEntity>
+    <Id>britain_european</Id>
+    <Names>
+      <Name language="English" value="European Britain" adjective="European British" />
+    </Names>
+  </LocationEntity>
+  <LocationEntity>
+    <Id>britain_imperial</Id>
+    <Names>
+      <Name language="English" value="Imperial Britain" adjective="Imperial British" />
+    </Names>
+  </LocationEntity>
+  <LocationEntity>
+    <Id>britain_occupied</Id>
+    <Names>
+      <Name language="English" value="Occupied Britain" adjective="Occupied British" />
+    </Names>
+  </LocationEntity>
+  <LocationEntity>
+    <Id>britain_roman</Id>
+    <Names>
+      <Name language="English" value="Roman Britain" adjective="Roman British" />
+    </Names>
+  </LocationEntity>
+  <LocationEntity>
     <Id>british_raj</Id>
     <WikidataId>Q129286</WikidataId>
     <Names>
@@ -5230,12 +5308,6 @@
     <Id>peru_central</Id>
     <Names>
       <Name language="English" value="Central Peru" adjective="Central Peruvian" />
-    </Names>
-  </LocationEntity>
-  <LocationEntity>
-    <Id>poland_central</Id>
-    <Names>
-      <Name language="English" value="Central Poland" adjective="Central Polish" />
     </Names>
   </LocationEntity>
   <LocationEntity>
@@ -9813,12 +9885,6 @@
     </Names>
   </LocationEntity>
   <LocationEntity>
-    <Id>britain_european</Id>
-    <Names>
-      <Name language="English" value="European Britain" adjective="European British" />
-    </Names>
-  </LocationEntity>
-  <LocationEntity>
     <Id>bulgaria_european</Id>
     <Names>
       <Name language="English" value="European Bulgaria" adjective="European Bulgarian" />
@@ -9894,12 +9960,6 @@
     <Id>lithuania_european</Id>
     <Names>
       <Name language="English" value="European Lithuania" adjective="European Lithuanian" />
-    </Names>
-  </LocationEntity>
-  <LocationEntity>
-    <Id>poland_european</Id>
-    <Names>
-      <Name language="English" value="European Poland" adjective="European Polish" />
     </Names>
   </LocationEntity>
   <LocationEntity>
@@ -19853,12 +19913,6 @@
     </Names>
   </LocationEntity>
   <LocationEntity>
-    <Id>polynesia_german</Id>
-    <Names>
-      <Name language="English" value="German Polynesia" adjective="German Polynesian" />
-    </Names>
-  </LocationEntity>
-  <LocationEntity>
     <Id>samoa_german</Id>
     <Names>
       <Name language="English" value="German Samoa" adjective="German Samoan" />
@@ -23161,23 +23215,6 @@
     </Names>
   </LocationEntity>
   <LocationEntity>
-    <Id>princess_anne_maryland</Id>
-    <WikidataId>Q754512</WikidataId>
-    <Names>
-      <Name language="English" value="Princess Anne" />
-      <Name language="Esperanto" value="Princino Anno" />
-      <Name language="Kazakh" value="Prïncessa Anna" />
-    </Names>
-  </LocationEntity>
-  <LocationEntity>
-    <Id>princess_anne_virginia</Id>
-    <WikidataId>Q7244540</WikidataId>
-    <Names>
-      <Name language="Chinese" value="Ānnī Gōngzhǔ" />
-      <Name language="English" value="Princess Anne" />
-    </Names>
-  </LocationEntity>
-  <LocationEntity>
     <Id>oxybia</Id>
     <Names>
       <Name language="English" value="Oxybia" adjective="Oxybian" />
@@ -23458,23 +23495,6 @@
     <WikidataId>Q24937427</WikidataId>
     <Names>
       <Name language="Dutch" value="Para" />
-    </Names>
-  </LocationEntity>
-  <LocationEntity>
-    <Id>papal_states</Id>
-    <WikidataId>Q170174</WikidataId>
-    <Names>
-      <Name language="Catalan" value="Estats Pontificis" />
-      <Name language="English" value="Papal States" />
-      <Name language="Finnish" value="Kirkkovaltio" />
-      <Name language="French" value="États Pontificaux" />
-      <Name language="Ido" value="Papala Stati" />
-      <Name language="Irish" value="Stáit an Phápa" />
-      <Name language="Luxembourgish" value="Kierchestaat" />
-      <Name language="Portuguese" value="Estados Papais" />
-      <Name language="Romanian" value="Statele Papale" />
-      <Name language="Spanish" value="Estados Pontificios" />
-      <Name language="Turkish" value="Papalık Devleti" />
     </Names>
   </LocationEntity>
   <LocationEntity>
@@ -24213,6 +24233,24 @@
     </Names>
   </LocationEntity>
   <LocationEntity>
+    <Id>poland_central</Id>
+    <Names>
+      <Name language="English" value="Central Poland" adjective="Central Polish" />
+    </Names>
+  </LocationEntity>
+  <LocationEntity>
+    <Id>poland_european</Id>
+    <Names>
+      <Name language="English" value="European Poland" adjective="European Polish" />
+    </Names>
+  </LocationEntity>
+  <LocationEntity>
+    <Id>poland_western</Id>
+    <Names>
+      <Name language="English" value="Western Poland" adjective="Western Polish" />
+    </Names>
+  </LocationEntity>
+  <LocationEntity>
     <Id>polynesia_central</Id>
     <Names>
       <Name language="English" value="Central Polynesia" adjective="Central Polynesian" />
@@ -24222,6 +24260,12 @@
     <Id>polynesia_colonial</Id>
     <Names>
       <Name language="English" value="Colonial Polynesia" adjective="Colonial Polynesian" />
+    </Names>
+  </LocationEntity>
+  <LocationEntity>
+    <Id>polynesia_german</Id>
+    <Names>
+      <Name language="English" value="German Polynesia" adjective="German Polynesian" />
     </Names>
   </LocationEntity>
   <LocationEntity>
@@ -24403,6 +24447,15 @@
     <Names>
       <Name language="English" value="Port Edward" />
       <Name language="Zulu" value="IPort Edward" />
+    </Names>
+  </LocationEntity>
+  <LocationEntity>
+    <Id>port_egmont</Id>
+    <WikidataId>Q1013070</WikidataId>
+    <Names>
+      <Name language="English" value="Port Egmont" />
+      <Name language="French" value="Poil de la Croisade" />
+      <Name language="Spanish" value="Puerto de la Cruzada" />
     </Names>
   </LocationEntity>
   <LocationEntity>
@@ -24657,6 +24710,23 @@
       <Name language="Esperanto" value="Marbrako de Princo Vilhelmo" />
       <Name language="Polish" value="Zatoka Księcia Williama" />
       <Name language="Portuguese" value="Enseada do Príncipe Guilherme" />
+    </Names>
+  </LocationEntity>
+  <LocationEntity>
+    <Id>princess_anne_maryland</Id>
+    <WikidataId>Q754512</WikidataId>
+    <Names>
+      <Name language="English" value="Princess Anne" />
+      <Name language="Esperanto" value="Princino Anno" />
+      <Name language="Kazakh" value="Prïncessa Anna" />
+    </Names>
+  </LocationEntity>
+  <LocationEntity>
+    <Id>princess_anne_virginia</Id>
+    <WikidataId>Q7244540</WikidataId>
+    <Names>
+      <Name language="Chinese" value="Ānnī Gōngzhǔ" />
+      <Name language="English" value="Princess Anne" />
     </Names>
   </LocationEntity>
   <LocationEntity>
@@ -29268,15 +29338,6 @@
     </Names>
   </LocationEntity>
   <LocationEntity>
-    <Id>port_egmont</Id>
-    <WikidataId>Q1013070</WikidataId>
-    <Names>
-      <Name language="English" value="Port Egmont" />
-      <Name language="French" value="Poil de la Croisade" />
-      <Name language="Spanish" value="Puerto de la Cruzada" />
-    </Names>
-  </LocationEntity>
-  <LocationEntity>
     <Id>streamstown_canada</Id>
     <WikidataId>Q7622711</WikidataId>
     <Names>
@@ -33727,6 +33788,36 @@
     </Names>
   </LocationEntity>
   <LocationEntity>
+    <Id>yugoslavia_central</Id>
+    <Names>
+      <Name language="English" value="Central Yugoslavia" adjective="Central Yugoslavian" />
+    </Names>
+  </LocationEntity>
+  <LocationEntity>
+    <Id>yugoslavia_colonial</Id>
+    <Names>
+      <Name language="English" value="Colonial Yugoslavia" adjective="Colonial Yugoslavian" />
+    </Names>
+  </LocationEntity>
+  <LocationEntity>
+    <Id>yugoslavia_communist</Id>
+    <Names>
+      <Name language="English" value="Communist Yugoslavia" adjective="Communist Yugoslavian" />
+    </Names>
+  </LocationEntity>
+  <LocationEntity>
+    <Id>yugoslavia_greater</Id>
+    <Names>
+      <Name language="English" value="Greater Yugoslavia" adjective="Greater Yugoslavian" />
+    </Names>
+  </LocationEntity>
+  <LocationEntity>
+    <Id>yugoslavia_radical</Id>
+    <Names>
+      <Name language="English" value="Radical Yugoslavia" adjective="Radical Yugoslavian" />
+    </Names>
+  </LocationEntity>
+  <LocationEntity>
     <Id>yukon_flats</Id>
     <WikidataId>Q8060822</WikidataId>
     <Names>
@@ -34553,12 +34644,6 @@
     <Id>persia_western</Id>
     <Names>
       <Name language="English" value="Western Persia" adjective="Western Persian" />
-    </Names>
-  </LocationEntity>
-  <LocationEntity>
-    <Id>poland_western</Id>
-    <Names>
-      <Name language="English" value="Western Poland" adjective="Western Polish" />
     </Names>
   </LocationEntity>
   <LocationEntity>
