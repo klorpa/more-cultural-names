@@ -104,7 +104,7 @@ build-edition \
 
 build-edition \
     'more-cultural-names' 'More Cultural Names' \
-    'CK3' '1.19.*' \
+    'CK3' '1.21.*' \
     --landed-titles "${VANILLA_FILES_DIR}/ck3_landed_titles.txt" --landed-titles-name '999_MoreCulturalNames.txt'
 
 build-edition \
@@ -119,7 +119,7 @@ build-edition \
 
 build-edition \
     'ce-more-cultural-names' 'Culture Expanded - More Cultural Names' \
-    'CK3CE' '1.19.*' \
+    'CK3CE' '1.20.*' \
     --landed-titles "${VANILLA_FILES_DIR}/ck3ce_landed_titles.txt" --landed-titles-name '873_MoreCulturalNames.txt'
 
 build-edition \
@@ -134,7 +134,7 @@ build-edition \
 
 build-edition \
     'mbp-more-cultural-names' 'More Bookmarks+ - More Cultural Names' \
-    'CK3MBP' '1.19.*' \
+    'CK3MBP' '1.20.*' \
     --landed-titles "${VANILLA_FILES_DIR}/ck3mbp_landed_titles.txt" --landed-titles-name '873_MoreCulturalNames.txt'
 
 build-edition \
@@ -149,8 +149,12 @@ build-edition \
 
 build-edition \
     'tfe-more-cultural-names' 'The Fallen Eagle - More Cultural Names' \
-    'CK3TFE' '1.16.*' \
+    'CK3TFE' '1.19.*' \
     --landed-titles "${VANILLA_FILES_DIR}/ck3tfe_landed_titles.txt" --landed-titles-name '873_MoreCulturalNames.txt'
+
+build-edition \
+    'more-cultural-names' 'More Cultural Names' \
+    'EU5' '1.4.*'
 
 build-edition \
     'more-cultural-names' 'More Cultural Names' \
@@ -188,6 +192,10 @@ build-edition \
 build-edition \
     "ti-more-cultural-names" "Terra Indomita: More Cultural Names" \
     "IR_TI" "2.0.*"
+
+build-edition \
+    'more-cultural-names' 'More Cultural Names' \
+    'Vic3' '1.15.*'
 
 cd "${REPO_DIR}"
 bash "${REPO_DIR}/scripts/count-localisations.sh"
