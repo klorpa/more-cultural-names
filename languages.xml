@@ -3077,6 +3077,10 @@
     </FallbackLanguages>
   </Language>
   <Language>
+    <Id>Ambonese</Id> <!-- Ambonese Malay -->
+    <Code iso-639-3="abs" />
+  </Language>
+  <Language>
     <Id>Amharic</Id>
     <Code iso-639-1="am" iso-639-2="amh" iso-639-3="amh" />
     <GameIds>
@@ -3285,6 +3289,10 @@
     <GameIds>
       <GameId game="EU5">angevin_dialect</GameId>
     </GameIds>
+  </Language>
+  <Language>
+    <Id>Angkola</Id> <!-- Batak Angkola -->
+    <Code iso-639-3="akb" />
   </Language>
   <Language>
     <Id>Anglic</Id>
@@ -3566,7 +3574,21 @@
     </FallbackLanguages>
   </Language>
   <Language>
+    <Id>Antiguan</Id> <!-- Antiguan and Barbudan Creole, Aanteegan an' Baabyuudan, Raabak -->
+    <Code iso-639-3="aig" />
+  </Language>
+  <Language>
     <Id>Antillean</Id> <!-- Antillean Creole, Antillean French Creole, Kreyol, Kwéyòl, Patois -->
+  </Language>
+  <Language>
+    <Id>Ao_Chungli</Id> <!-- Jungli Ao-->
+    <FallbackLanguages>
+      <LanguageId>Ao_Naga</LanguageId>
+    </FallbackLanguages>
+  </Language>
+  <Language>
+    <Id>Ao_Naga</Id> <!-- Ao, Central Naga -->
+    <Code iso-639-3="njo" />
   </Language>
   <Language>
     <Id>Apache_Western</Id> <!-- Coyotero Apache -->
@@ -287576,24 +287598,6 @@
     </FallbackLanguages>
   </Language>
   <Language>
-    <Id>Ambonese</Id> <!-- Ambonese Malay -->
-    <Code iso-639-3="abs" />
-  </Language>
-  <Language>
-    <Id>Antiguan</Id> <!-- Antiguan and Barbudan Creole, Aanteegan an' Baabyuudan, Raabak -->
-    <Code iso-639-3="aig" />
-  </Language>
-  <Language>
-    <Id>Ao_Chungli</Id> <!-- Jungli Ao-->
-    <FallbackLanguages>
-      <LanguageId>Ao_Naga</LanguageId>
-    </FallbackLanguages>
-  </Language>
-  <Language>
-    <Id>Ao_Naga</Id> <!-- Ao, Central Naga -->
-    <Code iso-639-3="njo" />
-  </Language>
-  <Language>
     <Id>Tujia</Id>
     <FallbackLanguages>
       <LanguageId>Tujia_North</LanguageId>
@@ -287615,10 +287619,6 @@
       <LanguageId>Tujia</LanguageId>
       <LanguageId>Tujia_North</LanguageId>
     </FallbackLanguages>
-  </Language>
-  <Language>
-    <Id>Angkola</Id> <!-- Batak Angkola -->
-    <Code iso-639-3="akb" />
   </Language>
   <Language>
     <Id>Bigwurrung</Id> <!-- Peek-Whurrung -->

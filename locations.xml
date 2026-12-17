@@ -143846,6 +143846,7 @@
     <WikidataId>Q40921</WikidataId>
     <GameIds>
       <GameId game="HOI4MDM" type="City" parent="1225">1269</GameId> <!-- Honiara -->
+      <GameId game="IR_ABW">525</GameId> <!-- Honiara -->
       <GameId game="Vic3" type="Hub">STATE_SOLOMON_ISLANDS_city</GameId> <!-- Honiara -->
     </GameIds>
     <Names>
@@ -363031,6 +363032,17 @@
     </Names>
   </LocationEntity>
   <LocationEntity>
+    <Id>xiping_datong</Id>
+    <GeoNamesId>2033628</GeoNamesId>
+    <WikidataId>Q14025977</WikidataId>
+    <GameIds>
+      <GameId game="IR_ABW">1230</GameId> <!-- Xiping -->
+    </GameIds>
+    <Names>
+      <Name language="Chinese" value="Xīpíng" />
+    </Names>
+  </LocationEntity>
+  <LocationEntity>
     <Id>xiping_ningxia</Id>
     <WikidataId>Q10519656</WikidataId>
     <GameIds>
@@ -363042,6 +363054,32 @@
     </GameIds>
     <Names>
       <Name language="Chinese" value="Xīpíng" />
+    </Names>
+  </LocationEntity>
+  <LocationEntity>
+    <Id>xiyu</Id>
+    <WikidataId>Q1190423</WikidataId>
+    <Names>
+      <Name language="Chinese_Cantonese" value="Sai Wik" />
+      <Name language="Chinese_Mandarin" value="Xīyù" />
+      <Name language="Chinese_Middle" value="Sei Ɦwɨk̚" />
+      <Name language="Chinese_Old" value="Sɯːl ɢʷrɯɡ" />
+      <Name language="Vietnamese" value="Tây Vực" />
+    </Names>
+  </LocationEntity>
+  <LocationEntity>
+    <Id>xizhou_wuzhou</Id>
+    <WikidataId>Q10396365</WikidataId>
+    <GameIds>
+      <GameId game="CK3AEP">c_xizhou_qian</GameId> <!-- Xizhou -->
+      <GameId game="CK3MBP">c_xizhou_qian_china</GameId> <!-- Xizhou -->
+    </GameIds>
+    <FallbackLocations>
+      <LocationId>xizhou_dongchuan</LocationId>
+      <LocationId>xizhou_hezhong</LocationId>
+    </FallbackLocations>
+    <Names>
+      <Name language="Chinese" value="Xīzhōu" />
     </Names>
   </LocationEntity>
   <LocationEntity>
@@ -363126,6 +363164,20 @@
     </Names>
   </LocationEntity>
   <LocationEntity>
+    <Id>yacuiba</Id>
+    <WikidataId>Q990743</WikidataId>
+    <GameIds>
+      <GameId game="IR_ABW">498</GameId> <!-- Yacuiba -->
+      <GameId game="Vic3" type="Hub">STATE_JUJUY_wood</GameId> <!-- Yacuiba -->
+    </GameIds>
+    <Names>
+      <Name language="Guarani" value="Yaku-iba" />
+      <Name language="Lithuanian" value="Jakuiba" />
+      <Name language="Quechua" value="Yakuywa" />
+      <Name language="Spanish" value="Yacuiba" />
+    </Names>
+  </LocationEntity>
+  <LocationEntity>
     <Id>yadrin</Id>
     <GeoNamesId>469809</GeoNamesId>
     <WikidataId>Q198859</WikidataId>
@@ -363177,6 +363229,19 @@
       <Name language="Turkish_Old" value="Yeterne" />
       <Name language="Uyghur" value="Yeterne" />
       <Name language="Vepsian" value="Jadrin" />
+    </Names>
+  </LocationEntity>
+  <LocationEntity>
+    <Id>yakeshi</Id>
+    <WikidataId>Q1010264</WikidataId>
+    <GameIds>
+      <GameId game="IR_ABW">582</GameId> <!-- Yakeshi -->
+    </GameIds>
+    <Names>
+      <Name language="Chinese_Cantonese" value="Ngaa Hak Sek" />
+      <Name language="Chinese_Mandarin" value="Yákèshí" />
+      <Name language="Latvian" value="Jakeši" />
+      <Name language="Lithuanian" value="Jakešis" />
     </Names>
   </LocationEntity>
   <LocationEntity>
@@ -364081,6 +364146,39 @@
       <Name language="Korean" value="Yallung" />
       <Name language="Russian" value="Yalu" />
       <Name language="Tamil" value="Yārlaṅ" />
+    </Names>
+  </LocationEntity>
+  <LocationEntity>
+    <Id>yarmouth_novascotia</Id>
+    <WikidataId>Q864688</WikidataId>
+    <GameIds>
+      <GameId game="IR_ABW">4923</GameId> <!-- Yarmouth -->
+    </GameIds>
+    <Names>
+      <Name language="English" value="Yarmouth" />
+      <Name language="Mikmaq" value="Keespongwitk" />
+    </Names>
+  </LocationEntity>
+  <LocationEntity>
+    <Id>yarmouth_wight</Id>
+    <WikidataId>Q921984</WikidataId>
+    <GameIds>
+      <GameId game="CK2">b_yarmouth</GameId> <!-- Yarmouth -->
+      <GameId game="CK2RoI">b_yarmouth</GameId> <!-- Yarmouth -->
+      <GameId game="EU5" type="Location">yarmouth</GameId> <!-- Yarmouth -->
+      <GameId game="IR_ABW">4923</GameId> <!-- Yarmouth -->
+    </GameIds>
+    <Names>
+      <Name language="Breton_Middle" value="Abergwern" />
+      <Name language="Dutch_Middle" value="Jarmuiden" />
+      <Name language="English_Middle" value="Yaremuth" />
+      <Name language="English_Old" value="Ermud" />
+      <Name language="English" value="Yarmouth" />
+      <Name language="German_Old_Low" value="Ermud" adjective="Ermudisk" />
+      <Name language="Icelandic" value="Járnamóða" />
+      <Name language="Japanese" value="Yāmasu" />
+      <Name language="Latin" value="Gariannorum" adjective="Gariannorensis" />
+      <Name language="Welsh_Middle" value="Abergwern" />
     </Names>
   </LocationEntity>
   <LocationEntity>
@@ -554762,32 +554860,6 @@
     </GameIds>
   </LocationEntity>
   <LocationEntity>
-    <Id>yarmouth_wight</Id>
-    <WikidataId>Q921984</WikidataId>
-    <GameIds>
-      <GameId game="CK2">b_yarmouth</GameId> <!-- Yarmouth -->
-      <GameId game="CK2RoI">b_yarmouth</GameId> <!-- Yarmouth -->
-    <Id>yarmouth_england</Id>
-    <GameIds>
-      <GameId game="CK2">b_yarmouth</GameId> <!-- Yarmouth -->
-      <GameId game="CK2RoI">b_yarmouth</GameId> <!-- Yarmouth -->
-      <GameId game="EU5" type="Location">yarmouth</GameId> <!-- Yarmouth -->
-      <GameId game="IR_ABW">4923</GameId> <!-- Yarmouth -->
-    </GameIds>
-    <Names>
-      <Name language="Breton_Middle" value="Abergwern" />
-      <Name language="Dutch_Middle" value="Jarmuiden" />
-      <Name language="English_Middle" value="Yaremuth" />
-      <Name language="English_Old" value="Ermud" />
-      <Name language="English" value="Yarmouth" />
-      <Name language="German_Old_Low" value="Ermud" adjective="Ermudisk" />
-      <Name language="Icelandic" value="Járnamóða" />
-      <Name language="Japanese" value="Yāmasu" />
-      <Name language="Latin" value="Gariannorum" adjective="Gariannorensis" />
-      <Name language="Welsh_Middle" value="Abergwern" />
-    </Names>
-  </LocationEntity>
-  <LocationEntity>
     <Id>yartsevo_smolensk</Id>
     <GameIds>
       <GameId game="CK2">b_yartsevo</GameId> <!-- Yartsevo -->
@@ -572876,17 +572948,6 @@
     <GameIds>
       <GameId game="CK3MBP">b_weert</GameId> <!-- Weert -->
     </GameIds>
-  </LocationEntity>
-  <LocationEntity>
-    <Id>xiyu</Id>
-    <WikidataId>Q1190423</WikidataId>
-    <Names>
-      <Name language="Chinese_Cantonese" value="Sai Wik" />
-      <Name language="Chinese_Mandarin" value="Xīyù" />
-      <Name language="Chinese_Middle" value="Sei Ɦwɨk̚" />
-      <Name language="Chinese_Old" value="Sɯːl ɢʷrɯɡ" />
-      <Name language="Vietnamese" value="Tây Vực" />
-    </Names>
   </LocationEntity>
   <LocationEntity>
     <Id>tibion</Id>
@@ -607820,6 +607881,9 @@
       <GameId game="CK3MBP">c_xinhui_china</GameId> <!-- Xinhui -->
       <GameId game="EU5" type="Province">xinhui_province</GameId> <!-- Xīnhuì -->
     </GameIds>
+    <Names>
+      <Name language="Chinese_Mandarin" value="Xīnhuì" />
+    </Names>
   </LocationEntity>
   <LocationEntity>
     <Id>huzhou</Id>
@@ -607848,23 +607912,6 @@
       <LocationId>xizhou_dongchuan</LocationId>
       <LocationId>xizhou_wuzhou</LocationId>
     </FallbackLocations>
-  </LocationEntity>
-  <LocationEntity>
-    <Id>xizhou_wuzhou</Id>
-    <WikidataId>Q10396365</WikidataId>
-    <GameIds>
-      <GameId game="CK3AEP">c_xizhou_qian</GameId> <!-- Xizhou -->
-      <GameId game="CK3MBP">c_xizhou_qian_china</GameId> <!-- Xizhou -->
-    </GameIds>
-    <FallbackLocations>
-      <LocationId>xizhou_dongchuan</LocationId>
-      <LocationId>xizhou_hezhong</LocationId>
-    </FallbackLocations>
-    <Names>
-      <Name language="Chinese" value="Xīzhōu" />
-    <Names>
-      <Name language="Chinese_Mandarin" value="Xīnhuì" />
-    </Names>
   </LocationEntity>
   <LocationEntity>
     <Id>xuandezhou</Id>
@@ -609893,6 +609940,8 @@
     </GameIds>
     <Names>
       <Name language="English" value="Coast of Iceland" />
+      <Name language="Sicilian" value="Costa d'Islanda" />
+      <Name language="Spanish" value="Costa de Islandia" />
     </Names>
   </LocationEntity>
   <LocationEntity>
@@ -691807,12 +691856,6 @@
     </GameIds>
   </LocationEntity>
   <LocationEntity>
-    <Id>honiara</Id>
-    <GameIds>
-      <GameId game="IR_ABW">525</GameId> <!-- Honiara -->
-    </GameIds>
-  </LocationEntity>
-  <LocationEntity>
     <Id>honorivka</Id>
     <GameIds>
       <GameId game="IR_ABW">2595</GameId> <!-- Honorivka -->
@@ -694661,16 +694704,26 @@
     </GameIds>
   </LocationEntity>
   <LocationEntity>
-    <Id>kocaali</Id>
+    <Id>kocaali_sakarya</Id>
+    <WikidataId>Q94593</WikidataId>
     <GameIds>
       <GameId game="IR_ABW">906</GameId> <!-- Kocaali -->
     </GameIds>
+    <Names>
+      <Name language="Lithuanian" value="Kodžalis" />
+      <Name language="Turkish" value="Kocaali" />
+    </Names>
   </LocationEntity>
   <LocationEntity>
-    <Id>kocaeli</Id>
+    <Id>kocaeli_province</Id>
+    <WikidataId>Q83965</WikidataId>
     <GameIds>
       <GameId game="IR_ABW">3428</GameId> <!-- Kocaeli -->
     </GameIds>
+    <Names>
+      <Name language="Lithuanian" value="Kodžaelis" />
+      <Name language="Turkish" value="Kocaeli" />
+    </Names>
   </LocationEntity>
   <LocationEntity>
     <Id>kocani</Id>
@@ -694824,10 +694877,17 @@
     </Names>
   </LocationEntity>
   <LocationEntity>
-    <Id>komsomolskoye</Id>
+    <Id>komsomolskoye_chuvashia</Id>
+    <WikidataId>Q1969503</WikidataId>
     <GameIds>
       <GameId game="IR_ABW">1207</GameId> <!-- Komsomolskoye -->
     </GameIds>
+    <Names>
+      <Name language="Dutch" value="Komsomolskoe" />
+      <Name language="German" value="Komsomolskoje" />
+      <Name language="Hungarian" value="Komszomolszkoje" />
+      <Name language="Norwegian" value="Komsomolskoje" />
+    </Names>
   </LocationEntity>
   <LocationEntity>
     <Id>kongolo</Id>
@@ -694839,12 +694899,6 @@
     <Id>konin</Id>
     <GameIds>
       <GameId game="IR_ABW">2551</GameId> <!-- Konin -->
-    </GameIds>
-  </LocationEntity>
-  <LocationEntity>
-    <Id>konotop</Id>
-    <GameIds>
-      <GameId game="IR_ABW">28</GameId> <!-- Konotop -->
     </GameIds>
   </LocationEntity>
   <LocationEntity>
@@ -706230,9 +706284,15 @@
   </LocationEntity>
   <LocationEntity>
     <Id>pithiviers</Id>
+    <WikidataId>Q217159</WikidataId>
     <GameIds>
       <GameId game="IR_ABW">1637</GameId> <!-- Pithiviers -->
     </GameIds>
+    <Names>
+      <Name language="Azeri" value="Pitive" />
+      <Name language="French" value="Pithiviers" />
+      <Name language="Latin" value="Pithiverium" />
+    </Names>
   </LocationEntity>
   <LocationEntity>
     <Id>piura</Id>
@@ -706253,8 +706313,8 @@
       <GameId game="IR_ABW">86</GameId> <!-- Plassac -->
     </GameIds>
     <Names>
-      <Name language="Latin" value="Placiacum" />
       <Name language="French" value="Plassac" />
+      <Name language="Latin" value="Placiacum" />
     </Names>
   </LocationEntity>
   <LocationEntity>
@@ -724651,31 +724711,6 @@
     </GameIds>
   </LocationEntity>
   <LocationEntity>
-    <Id>xiping_datong</Id>
-    <GeoNamesId>2033628</GeoNamesId>
-    <WikidataId>Q14025977</WikidataId>
-    <GameIds>
-      <GameId game="IR_ABW">1230</GameId> <!-- Xiping -->
-    </GameIds>
-    <Names>
-      <Name language="Chinese" value="Xīpíng" />
-    </Names>
-  </LocationEntity>
-  <LocationEntity>
-    <Id>yacuiba</Id>
-    <WikidataId>Q990743</WikidataId>
-    <GameIds>
-      <GameId game="IR_ABW">498</GameId> <!-- Yacuiba -->
-      <GameId game="Vic3" type="Hub">STATE_JUJUY_wood</GameId> <!-- Yacuiba -->
-    </GameIds>
-    <Names>
-      <Name language="Guarani" value="Yaku-iba" />
-      <Name language="Lithuanian" value="Jakuiba" />
-      <Name language="Quechua" value="Yakuywa" />
-      <Name language="Spanish" value="Yacuiba" />
-    </Names>
-  </LocationEntity>
-  <LocationEntity>
     <Id>yagra</Id>
     <GameIds>
       <GameId game="IR_ABW">1048</GameId> <!-- Yagra -->
@@ -724686,19 +724721,6 @@
     <GameIds>
       <GameId game="IR_ABW">5496</GameId> <!-- Yakacik -->
     </GameIds>
-  </LocationEntity>
-  <LocationEntity>
-    <Id>yakeshi</Id>
-    <WikidataId>Q1010264</WikidataId>
-    <GameIds>
-      <GameId game="IR_ABW">582</GameId> <!-- Yakeshi -->
-    </GameIds>
-    <Names>
-      <Name language="Chinese_Cantonese" value="Ngaa Hak Sek" />
-      <Name language="Chinese_Mandarin" value="Yákèshí" />
-      <Name language="Latvian" value="Jakeši" />
-      <Name language="Lithuanian" value="Jakešis" />
-    </Names>
   </LocationEntity>
   <LocationEntity>
     <Id>yakymivka</Id>
@@ -724749,17 +724771,6 @@
     <GameIds>
       <GameId game="IR_ABW">2835</GameId> <!-- Yany Kapu -->
     </GameIds>
-  </LocationEntity>
-  <LocationEntity>
-    <Id>yarmouth_novascotia</Id>
-    <WikidataId>Q864688</WikidataId>
-    <GameIds>
-      <GameId game="IR_ABW">4923</GameId> <!-- Yarmouth -->
-    </GameIds>
-    <Names>
-      <Name language="English" value="Yarmouth" />
-      <Name language="Mikmaq" value="Keespongwitk" />
-    </Names>
   </LocationEntity>
   <LocationEntity>
     <Id>yaroslavl</Id>
