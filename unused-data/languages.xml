@@ -357,6 +357,10 @@
     </FallbackLanguages>
   </Language>
   <Language>
+    <Id>Bawm</Id> <!-- Bawm Zo, Banjogi -->
+    <Code iso-639-3="bgr" />
+  </Language>
+  <Language>
     <Id>Beurla_Reagaird</Id> <!-- Beurla Reagair -->
   </Language>
   <Language>
@@ -1107,6 +1111,10 @@
   <Language>
     <Id>Faifi</Id> <!-- ʾal-lahja ʾal-Fayfiya, Ḫawlāniya -->
     <Code iso-639-3="fif" />
+  </Language>
+  <Language>
+    <Id>Falam</Id> <!-- Falam Chin, Lai -->
+    <Code iso-639-3="cfm" />
   </Language>
   <Language>
     <Id>Faliscan</Id>
@@ -2429,7 +2437,7 @@
     <Code iso-639-3="xlu" />
     <FallbackLanguages>
       <LanguageId>Luwian</LanguageId>
-      <LanguageId>Luwian_Cuneiform</LanguageId>
+      <LanguageId>Luwian_Hieroglyphic</LanguageId>
     </FallbackLanguages>
   </Language>
   <Language>
@@ -3017,6 +3025,10 @@
     <Id>Ngarrkic</Id> <!-- Ngarrga, Ngarrka, Ngarga, Yapa -->
   </Language>
   <Language>
+    <Id>Ngawn</Id> <!-- Ngawn Chin -->
+    <Code iso-639-3="cnw" />
+  </Language>
+  <Language>
     <Id>Niantic_East</Id>
     <FallbackLanguages>
       <LanguageId>Narragansett</LanguageId>
@@ -3298,8 +3310,16 @@
     <Code iso-639-3="ppi" />
   </Language>
   <Language>
+    <Id>Paite</Id>
+    <Code iso-639-3="pck" />
+  </Language>
+  <Language>
     <Id>PaiuteNorth</Id> <!-- Northern Paiute, Numu, Paviotso -->
     <Code iso-639-3="pao" />
+  </Language>
+  <Language>
+    <Id>Pangkhua</Id> <!-- Pangkhu, Paang -->
+    <Code iso-639-3="pkh" />
   </Language>
   <Language>
     <Id>ParkariKoli</Id>
@@ -3678,6 +3698,10 @@
   <Language>
     <Id>Saisiyat</Id> <!-- Saisiat -->
     <Code iso-639-3="xsy" />
+  </Language>
+  <Language>
+    <Id>Sakachep</Id> <!-- Khelma, Achep -->
+    <Code iso-639-3="sch" />
   </Language>
   <Language>
     <Id>Salawati</Id> <!-- Maden -->
@@ -4817,6 +4841,9 @@
   <Language>
     <Id>Yupik_Nauklan</Id> <!-- Naukan Yupik, Naukan Siberian Yupik, Nuvuqaghmiistun -->
     <Code iso-639-3="ynk" />
+    <FallbackLanguages>
+      <LanguageId>Yupik</LanguageId>
+    </FallbackLanguages>
   </Language>
   <Language>
     <Id>Yurats</Id> <!-- Yurak -->

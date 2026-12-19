@@ -37746,6 +37746,9 @@
       <GameId game="CK2HIP">b_bambasi</GameId> <!-- Bambasi -->
       <GameId game="CK2RoI">b_bambasi</GameId> <!-- Bambasi -->
     </GameIds>
+    <Names>
+      <Name language="French" value="Bambasi" />
+    </Names>
   </LocationEntity>
   <LocationEntity>
     <Id>bamburgh</Id>
@@ -37764,10 +37767,10 @@
       <GameId game="CK3SoW">b_bamburgh</GameId> <!-- Bamburgh -->
       <GameId game="CK3TFE">b_bamburgh</GameId> <!-- Din Guarie -->
       <GameId game="CK3TFE">c_northumberland</GameId> <!-- Din Guarie -->
+      <GameId game="IR">2111</GameId> <!-- Otadini -->
       <GameId game="IR_AoE">2111</GameId> <!-- Bebbanburh -->
       <GameId game="IR_INV">2111</GameId> <!-- Otadini -->
       <GameId game="IR_TI">2111</GameId> <!-- Otadini -->
-      <GameId game="IR">2111</GameId> <!-- Otadini -->
     </GameIds>
     <Names>
       <Name language="Breton_Middle" value="Din Gaurie" />
@@ -48194,9 +48197,9 @@
       <GameId game="CK2RoI">b_bethlehem</GameId> <!-- Bethlehem -->
       <GameId game="CK3MBP">b_bethlehem</GameId> <!-- Bethlehem -->
       <GameId game="HOI4MDM" type="City" parent="277">1358</GameId> <!-- Bethlehem -->
-      <GameId game="Vic3" type="Hub">STATE_VRYSTAAT_farm</GameId> <!-- Bethlehem -->
     </GameIds>
     <FallbackLocations>
+      <LocationId>bethlehem_freestate</LocationId>
       <LocationId>bethlehem_pennsylvania</LocationId>
     </FallbackLocations>
     <Names>
@@ -48297,10 +48300,26 @@
     </Names>
   </LocationEntity>
   <LocationEntity>
+    <Id>bethlehem_freestate</Id>
+    <WikidataId>Q831326</WikidataId>
+    <GameIds>
+      <GameId game="Vic3" type="Hub">STATE_VRYSTAAT_farm</GameId> <!-- Bethlehem -->
+    </GameIds>
+    <FallbackLocations>
+      <LocationId>bethlehem</LocationId>
+      <LocationId>bethlehem_pennsylvania</LocationId>
+    </FallbackLocations>
+    <Names>
+      <Name language="English" value="Bethlehem" />
+      <Name language="Sotho" value="Bethlehema" />
+    </Names>
+  </LocationEntity>
+  <LocationEntity>
     <Id>bethlehem_pennsylvania</Id>
     <WikidataId>Q164380</WikidataId>
     <FallbackLocations>
       <LocationId>bethlehem</LocationId>
+      <LocationId>bethlehem_freestate</LocationId>
     </FallbackLocations>
     <Names>
       <Name language="English" value="Bethlehem" />
@@ -96968,6 +96987,7 @@
       <GameId game="CK3TFE">b_dieppe</GameId> <!-- Dieppe -->
       <GameId game="HOI4" type="City" parent="15">485</GameId> <!-- Dieppe -->
       <GameId game="HOI4TGW" type="City" parent="15">485</GameId> <!-- Dieppe -->
+      <GameId game="IR_ABW">3209</GameId> <!-- Dieppe -->
     </GameIds>
     <Names>
       <Name language="Arabic" value="Dyib" />
@@ -174359,6 +174379,7 @@
       <GameId game="CK3IBL">c_nubt</GameId> <!-- Nubt -->
       <GameId game="CK3TBA">b_1232</GameId> <!-- Nubt -->
       <GameId game="CK3TBA">c_nubt</GameId> <!-- Nubt -->
+      <GameId game="IR_ABW">2001</GameId> <!-- Kawm Umbu -->
       <GameId game="IR_TBA">1232</GameId> <!-- Nubt -->
     </GameIds>
     <Names>
@@ -178844,6 +178865,9 @@
       <GameId game="CK3SoW">b_kufan_kanawa</GameId> <!-- Kufan Kanawa -->
       <GameId game="CK3TFE">b_kufan_kanawa</GameId> <!-- Kufan Kanawa -->
     </GameIds>
+    <Names>
+      <Name language="French" value="Koufan Kanawa" />
+    </Names>
   </LocationEntity>
   <LocationEntity>
     <Id>kufstein</Id>
@@ -178861,6 +178885,7 @@
       <GameId game="CK3MBP">b_kufstein</GameId> <!-- Kufstein -->
       <GameId game="CK3SoW">b_kufstein</GameId> <!-- Kufstein -->
       <GameId game="CK3TFE">b_kufstein</GameId> <!-- Kufstein -->
+      <GameId game="IR_ABW">3217</GameId> <!-- Kufstein -->
     </GameIds>
     <Names>
       <Name language="Arabic" value="Kūfštāīn" />
@@ -374206,6 +374231,7 @@
       <GameId game="CK3SoW">c_bamberg</GameId> <!-- Bamberg -->
       <GameId game="CK3TFE">b_bamberg</GameId> <!-- Bamberg -->
       <GameId game="CK3TFE">c_bamberg</GameId> <!-- Bamberg -->
+      <GameId game="IR_ABW">2692</GameId> <!-- Bamberg -->
     </GameIds>
     <Names>
       <Name language="Azeri" value="Bamberq" />
@@ -398608,26 +398634,15 @@
     </Names>
   </LocationEntity>
   <LocationEntity>
-    <Id>flensborg</Id>
+    <Id>flensburg_schleswigholstein</Id>
+    <WikidataId>Q3798</WikidataId>
     <GameIds>
       <GameId game="CK2">b_flensborg</GameId> <!-- Flensborg -->
       <GameId game="CK2HIP">b_flensborg</GameId> <!-- Flænsburgh -->
       <GameId game="CK2RoI">b_flensborg</GameId> <!-- Flensborg -->
       <GameId game="HOI4" type="City" parent="909">317</GameId> <!-- Flensburg -->
       <GameId game="HOI4TGW" type="City" parent="58">317</GameId> <!-- Flensburg -->
-    </GameIds>
-    <Names>
-      <Name language="Danish" value="Flensborg" />
-      <Name language="Frisian_West" value="Flensborag" />
-      <Name language="German_Middle_High" value="Flenesburc" adjective="Flenesburcis" />
-      <Name language="German" value="Flensburg" adjective="Flensburgisch" />
-      <Name language="Icelandic" value="Flensborg" />
-    </Names>
-  </LocationEntity>
-  <LocationEntity>
-    <Id>flensburg_schleswigholstein</Id>
-    <WikidataId>Q3798</WikidataId>
-    <GameIds>
+      <GameId game="IR_ABW">2965</GameId> <!-- Flensburg -->
       <GameId game="Vic3" type="Hub">STATE_SCHLESWIG_HOLSTEIN_farm</GameId> <!-- Flensburg -->
     </GameIds>
     <Names>
@@ -398642,6 +398657,7 @@
       <Name language="Galician" value="Flensburgo" />
       <Name language="German_Low_West" value="Flensbörg" />
       <Name language="German_Low" value="Flensborg" />
+      <Name language="German_Middle_High" value="Flenesburc" adjective="Flenesburcis" />
       <Name language="German" value="Flensburg" adjective="Flensburgisch" />
       <Name language="Icelandic" value="Flensborg" />
       <Name language="Latin" value="Flensburgum" />
@@ -682618,26 +682634,32 @@
   </LocationEntity>
   <LocationEntity>
     <Id>baltiysk</Id>
+    <WikidataId>Q5660</WikidataId>
     <GameIds>
       <GameId game="IR_ABW">3349</GameId> <!-- Baltiysk -->
     </GameIds>
+    <Names>
+      <Name language="Estonian" value="Baltiisk" />
+      <Name language="French" value="Baltiïsk" />
+      <Name language="Frisian_North" value="Baltijsk" />
+      <Name language="German_Before1946" value="Pillau" />
+      <Name language="German" value="Baltijsk" />
+      <Name language="Hungarian" value="Baltyijszk" />
+      <Name language="Latin" value="Pillavia" />
+      <Name language="Latvian_Before1946" value="Pillava" />
+      <Name language="Latvian" value="Baltijska" />
+      <Name language="Lithuanian_Before1946" value="Piliava" />
+      <Name language="Lithuanian" value="Baltijskas" />
+      <Name language="Polish_Before1946" value="Piława" />
+      <Name language="Polish" value="Bałtyjsk" />
+      <Name language="Prussian_Old" value="Pile" comment="Or Pil" />
+      <Name language="Sorbian_Upper" value="Baltijsk" />
+    </Names>
   </LocationEntity>
   <LocationEntity>
-    <Id>baluzah</Id>
+    <Id>baluzah_egypt</Id>
     <GameIds>
       <GameId game="IR_ABW">2468</GameId> <!-- Baluzah -->
-    </GameIds>
-  </LocationEntity>
-  <LocationEntity>
-    <Id>bamako</Id>
-    <GameIds>
-      <GameId game="IR_ABW">819</GameId> <!-- Bamako -->
-    </GameIds>
-  </LocationEntity>
-  <LocationEntity>
-    <Id>bamberg</Id>
-    <GameIds>
-      <GameId game="IR_ABW">2692</GameId> <!-- Bamberg -->
     </GameIds>
   </LocationEntity>
   <LocationEntity>
@@ -682665,9 +682687,17 @@
   </LocationEntity>
   <LocationEntity>
     <Id>bandar_lampung</Id>
+    <WikidataId>Q8156</WikidataId>
     <GameIds>
       <GameId game="IR_ABW">288</GameId> <!-- Bandar Lampung -->
     </GameIds>
+    <Names>
+      <Name language="Indonesian_Before1983" value="Tanjungkarang–Telukbetung" />
+      <Name language="Indonesian" value="Bandar Lampung" />
+      <Name language="Lampung" value="Bandarlampung" />
+      <Name language="Latvian" value="Bandara Lampunga" />
+      <Name language="Lithuanian" value="Bandar Lampungas" />
+    </Names>
   </LocationEntity>
   <LocationEntity>
     <Id>bandarbeyla</Id>
@@ -682688,9 +682718,14 @@
   </LocationEntity>
   <LocationEntity>
     <Id>banfora</Id>
+    <WikidataId>Q214651</WikidataId>
     <GameIds>
       <GameId game="IR_ABW">339</GameId> <!-- Banfora -->
     </GameIds>
+    <Names>
+      <Name language="Japanese" value="Banfora" />
+      <Name language="Sinhala" value="Banforā" />
+    </Names>
   </LocationEntity>
   <LocationEntity>
     <Id>bangalore_norway</Id>
@@ -687859,12 +687894,6 @@
     </GameIds>
   </LocationEntity>
   <LocationEntity>
-    <Id>dieppe</Id>
-    <GameIds>
-      <GameId game="IR_ABW">3209</GameId> <!-- Dieppe -->
-    </GameIds>
-  </LocationEntity>
-  <LocationEntity>
     <Id>digoin</Id>
     <GameIds>
       <GameId game="IR_ABW">1913</GameId> <!-- Digoin -->
@@ -689336,12 +689365,6 @@
     <Id>flamanzi</Id>
     <GameIds>
       <GameId game="IR_ABW">3129</GameId> <!-- Flamanzi -->
-    </GameIds>
-  </LocationEntity>
-  <LocationEntity>
-    <Id>flensburg</Id>
-    <GameIds>
-      <GameId game="IR_ABW">2965</GameId> <!-- Flensburg -->
     </GameIds>
   </LocationEntity>
   <LocationEntity>
@@ -693914,12 +693937,6 @@
     </GameIds>
   </LocationEntity>
   <LocationEntity>
-    <Id>kaunas</Id>
-    <GameIds>
-      <GameId game="IR_ABW">4512</GameId> <!-- Kaunas -->
-    </GameIds>
-  </LocationEntity>
-  <LocationEntity>
     <Id>kavadarci</Id>
     <GameIds>
       <GameId game="IR_ABW">1594</GameId> <!-- Kavadarci -->
@@ -693939,15 +693956,14 @@
   </LocationEntity>
   <LocationEntity>
     <Id>kavieng</Id>
+    <WikidataId>Q1017358</WikidataId>
     <GameIds>
       <GameId game="IR_ABW">665</GameId> <!-- Kavieng -->
     </GameIds>
-  </LocationEntity>
-  <LocationEntity>
-    <Id>kawm_umbu</Id>
-    <GameIds>
-      <GameId game="IR_ABW">2001</GameId> <!-- Kawm Umbu -->
-    </GameIds>
+    <Names>
+      <Name language="Japanese" value="Kabien" />
+      <Name language="Lithuanian" value="Kaviengas" />
+    </Names>
   </LocationEntity>
   <LocationEntity>
     <Id>kayapinar</Id>
@@ -693981,15 +693997,29 @@
   </LocationEntity>
   <LocationEntity>
     <Id>kazimierza_wielka</Id>
+    <WikidataId>Q1406641</WikidataId>
     <GameIds>
       <GameId game="IR_ABW">3895</GameId> <!-- Kazimierza Wielka -->
     </GameIds>
+    <Names>
+      <Name language="Latvian" value="Kazimeža Velka" />
+      <Name language="Polish" value="Kazimierza Wielka" />
+      <Name language="Silesian" value="Wjelgo Kaźimjerza" />
+    </Names>
   </LocationEntity>
   <LocationEntity>
-    <Id>kearney</Id>
+    <Id>kearney_nebraska</Id>
+    <WikidataId>Q846044</WikidataId>
     <GameIds>
       <GameId game="IR_ABW">1079</GameId> <!-- Kearney -->
     </GameIds>
+    <Names>
+      <Name language="English" value="Kearney" />
+      <Name language="Japanese" value="Kānī" />
+      <Name language="Kazakh" value="Kïrnéý" />
+      <Name language="Latvian" value="Kērnija" />
+      <Name language="Lithuanian" value="Kernis" />
+    </Names>
   </LocationEntity>
   <LocationEntity>
     <Id>kebili</Id>
@@ -695462,12 +695492,6 @@
     <Id>kuchyatrea</Id>
     <GameIds>
       <GameId game="IR_ABW">4919</GameId> <!-- Kuchyatrea -->
-    </GameIds>
-  </LocationEntity>
-  <LocationEntity>
-    <Id>kufstein</Id>
-    <GameIds>
-      <GameId game="IR_ABW">3217</GameId> <!-- Kufstein -->
     </GameIds>
   </LocationEntity>
   <LocationEntity>
@@ -710025,16 +710049,32 @@
     </GameIds>
   </LocationEntity>
   <LocationEntity>
-    <Id>shevchenkove</Id>
+    <Id>shevchenkove_kharkiv</Id>
+    <WikidataId>Q1002607</WikidataId>
     <GameIds>
       <GameId game="IR_ABW">2050</GameId> <!-- Shevchenkove -->
     </GameIds>
+    <Names>
+      <Name language="Catalan" value="Xevtxénkove" />
+      <Name language="French" value="Chevtchenkove" />
+      <Name language="Italian" value="Ševčenkove" />
+      <Name language="Polish" value="Szewczenkowe" />
+      <Name language="Romanian" value="Șevcenkove" />
+      <Name language="Slovene" value="Ševčenkove" />
+      <Name language="Swedish" value="Sjevtjenkove" />
+    </Names>
   </LocationEntity>
   <LocationEntity>
-    <Id>shibin_al_kawm</Id>
+    <Id>shibin_el_kom</Id>
+    <WikidataId>Q31350</WikidataId>
     <GameIds>
       <GameId game="IR_ABW">4633</GameId> <!-- Shibin al Kawm -->
     </GameIds>
+    <Names>
+      <Name language="Czech" value="Šibin el-Kom" />
+      <Name language="Lithuanian" value="Šibin al Komas" />
+      <Name language="Turkish" value="Şibin el-Kom" />
+    </Names>
   </LocationEntity>
   <LocationEntity>
     <Id>shiekh_salem</Id>
@@ -710079,6 +710119,7 @@
     <WikidataId>Q80517</WikidataId>
     <GameIds>
       <GameId game="IR_ABW">898</GameId> <!-- Shreveport -->
+      <GameId game="Vic3" type="Hub">STATE_LOUISIANA_mine</GameId> <!-- Shreveport -->
     </GameIds>
     <Names>
       <Name language="English" value="Shreveport" />
@@ -730790,11 +730831,19 @@
   </LocationEntity>
   <LocationEntity>
     <Id>evansville_indiana</Id>
+    <WikidataId>Q486459</WikidataId>
     <GameIds>
       <GameId game="Vic3" type="Hub">STATE_INDIANA_mine</GameId> <!-- Evansville -->
     </GameIds>
     <Names>
+      <Name language="Azeri" value="Evansvill" />
       <Name language="English" value="Evansville" />
+      <Name language="Latin" value="Evansvicum" />
+      <Name language="Latvian" value="Evansvila" />
+      <Name language="Lithuanian" value="Evansvilis" />
+      <Name language="Navajo" value="Ahéénílíinii" />
+      <Name language="Talysh" value="Evansvill" />
+      <Name language="Toki_Pona" value="Epanwi" />
     </Names>
   </LocationEntity>
   <LocationEntity>
